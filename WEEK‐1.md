@@ -1,0 +1,18 @@
+GIT Branching - Shreya Shantharama Shetty
+
+I have created Branching Strategies for our team GitHub repository.
+we will be having main branch , develop branch , and local branches out of develop branch.
+all team members will be doing changes in their local branch and later member has to raise pull request and once its approved and it will be merged to develop.
+UI Template - Shreya Shantharama Shetty
+
+I have created UI templates for
+
+Theme Page for Adventures
+Detailed Adventures Page
+Booking Confirmation Page with user details
+Booking Confirmation Page
+JIRA Board Handling - Shreya Shantharama Shetty
+
+Created JIRA Board for our team
+Created EPIC - 2 JIRA issues
+Configured Time tracking field for our JIRA Board, so that team members can add their time spent on stories they are working on.
