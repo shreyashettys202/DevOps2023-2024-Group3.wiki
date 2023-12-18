@@ -13,7 +13,7 @@ I have created UI templates for
 * Booking Confirmation Page with user details
 * Booking Confirmation Page
 
-* JIRA Board Handling - Shreya Shantharama Shetty
+**JIRA Board Handling - Shreya Shantharama Shetty**
 
 * Created JIRA Board for our team
 * Created EPIC - 2 JIRA issues
