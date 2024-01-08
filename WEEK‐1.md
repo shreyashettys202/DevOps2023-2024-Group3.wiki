@@ -4,6 +4,15 @@
 * we will be having main branch , develop branch , and local branches out of develop branch.
 * all team members will be doing changes in their local branch and later member has to raise pull request and once its approved and it will be merged to develop.
 
+**Project Brief - Jolly Kannampuzha Joy**
+
+* Project brief doc with information - sprint duration, members, project overview
+
+** Backlog excel doc **
+
+* Backlog items and sprint number maps *
+
+
 **UI Template - Shreya Shantharama Shetty**
 
 I have created UI templates for
