@@ -1,1 +1,3 @@
-Booking Page - UI Template
+**Booking Page - Requirement doc - Jolly Kannampuzha Joy**
+
+* Booking Page - Requirements doc done *
