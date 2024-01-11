@@ -4,4 +4,4 @@
 
 **Sprint 1 - Retrospective JIRA board creation - Jolly Kannampuzha Joy**
 
-* Moderated and briefs scrum meeting. Motivated and supported team for daily activities.
+* Moderated and briefs scrum meeting, retrospective, planning meeting. Motivated and supported team for daily activities.
