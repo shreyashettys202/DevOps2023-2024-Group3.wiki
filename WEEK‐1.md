@@ -4,15 +4,6 @@
 * we will be having main branch , develop branch , and local branches out of develop branch.
 * all team members will be doing changes in their local branch and later member has to raise pull request and once its approved and it will be merged to develop.
 
-**Project Brief - Jolly Kannampuzha Joy**
-
-* Project brief doc with information - sprint duration, members, project overview
-
-** Backlog excel doc **
-
-* Backlog items and sprint number maps *
-
-
 **UI Template - Shreya Shantharama Shetty**
 
 I have created UI templates for
@@ -27,3 +18,15 @@ I have created UI templates for
 * Created JIRA Board for our team
 * Created EPIC - 2 JIRA issues
 * Configured Time tracking field for our JIRA Board, so that team members can add their time spent on stories they are working on.
+
+**Project Brief - Jolly Kannampuzha Joy**
+
+* Project brief doc with information - sprint duration, members, project overview
+
+** Backlog excel doc - Jolly Kannampuzha Joy **
+
+* High level - Backlog items and sprint number mappings done*
+
+** DGW-2- Sprint 1 planning V1.docx  - Jolly Kannampuzha Joy **
+
+* Sprint 1 planning doc prepared.*
