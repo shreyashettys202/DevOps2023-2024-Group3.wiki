@@ -19,11 +19,11 @@ I have created UI templates for
 * Created EPIC - 2 JIRA issues
 * Configured Time tracking field for our JIRA Board, so that team members can add their time spent on stories they are working on.
 
-**Project Brief - Jolly Kannampuzha Joy**
+**Project Brief - Project Brief  V1.docx - Jolly Kannampuzha Joy**
 
 * Project brief doc with information - sprint duration, members, project overview
 
-**Backlog excel doc - Jolly Kannampuzha Joy**
+**DGM-BACKLOG V1.xlsx - Backlog excel doc - Jolly Kannampuzha Joy**
 
 * High level - Backlog items and sprint number mappings done*
 
