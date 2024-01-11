@@ -23,10 +23,10 @@ I have created UI templates for
 
 * Project brief doc with information - sprint duration, members, project overview
 
-** Backlog excel doc - Jolly Kannampuzha Joy **
+** Backlog excel doc - Jolly Kannampuzha Joy**
 
 * High level - Backlog items and sprint number mappings done*
 
-** DGW-2- Sprint 1 planning V1.docx  - Jolly Kannampuzha Joy **
+** DGW-2- Sprint 1 planning V1.docx  - Jolly Kannampuzha Joy**
 
 * Sprint 1 planning doc prepared.*
