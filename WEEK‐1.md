@@ -15,6 +15,7 @@ I have created UI templates for
 
 **JIRA Board Handling - Shreya Shantharama Shetty**
 
+[ Add a custom footer](https://github.com/shreyashettys202/DevOps2023-2024-Group3/wiki/_new?wiki%5Bname%5D=_Footer)
 * Created JIRA Board for our team
 * Created EPIC - 2 JIRA issues
 * Configured Time tracking field for our JIRA Board, so that team members can add their time spent on stories they are working on.
@@ -30,3 +31,9 @@ I have created UI templates for
 **DGW-2- Sprint 1 planning V1.docx  - Jolly Kannampuzha Joy**
 
 * Sprint 1 planning doc prepared.*
+
+**Database Implementation ---> pavan kalyan In Sprint-1**
+
+1. I have completed configuring the data base using mongodb
+1. Setting up the environment for the project.
+1. creating the separate git branches for the individual coding section.
