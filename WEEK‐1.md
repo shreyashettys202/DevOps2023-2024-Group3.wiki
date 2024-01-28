@@ -38,6 +38,7 @@ I have created UI templates for
 1. creating the separate git branches for the individual coding section.
 
 **UI Template - Riya Devikar**
+
 I have created UI templates for
 
 * Home Page
