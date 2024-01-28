@@ -36,3 +36,14 @@ I have created UI templates for
 1. I have completed configuring the data base using mongodb
 1. Setting up the environment for the project.
 1. creating the separate git branches for the individual coding section.
+
+** UI Template - Riya Devikar **
+I have created UI templates for
+
+* Home Page
+* Sign Up Page
+* Sign In Page
+* Forgot Password Page
+
+** Analysis For Various Tech. Languages and Frameworks, that could be used for implementation
+of frontend web application development.
