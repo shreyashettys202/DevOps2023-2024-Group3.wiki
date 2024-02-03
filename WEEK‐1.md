@@ -31,11 +31,11 @@ I have created UI templates for
 
 * Sprint 1 planning doc prepared.*
 
-**Database Implementation ---> pavan kalyan In Sprint-1**
+**Database Implementation Pavan Kalyan**
 
-1. I have completed configuring the data base using mongodb
-1. Setting up the environment for the project.
-1. creating the separate git branches for the individual coding section.
+* I have completed configuring the data base using mongodb
+* Setting up the environment for the project.
+* creating the separate git branches for the individual coding section.
 
 **UI Template - Riya Devikar**
 
